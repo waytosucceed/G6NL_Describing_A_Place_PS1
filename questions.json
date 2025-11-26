@@ -1,0 +1,62 @@
+{
+  "heading": "Describing A Place",
+  "topics": [
+    {
+      "heading": "Describing A Place",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What does the word “discreet” mean?"],
+    "options": [
+      { "text": "Loud and noticeable" },
+      { "text": "Careful and not easily noticed" },
+      { "text": "Bright and colourful" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which sentence correctly uses the word “glisten”?"],
+    "options": [
+      { "text": "The dog will glisten at the stranger." },
+      { "text": "The stars began to glisten in the night sky." },
+      { "text": "She glistened her homework carefully." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is the meaning of “tranquil”?"],
+    "options": [
+      { "text": "Calm and peaceful" },
+      { "text": "Busy and loud" },
+      { "text": "Dark and gloomy" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence correctly uses “pale”?"],
+    "options": [
+      { "text": "She carried a pale of milk." },
+      { "text": "The pale barked loudly." },
+      { "text": "His face turned pale after hearing the news." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which word refers to an animal’s feet?"],
+    "options": [
+      { "text": "Pause" },
+      { "text": "Pail" },
+      { "text": "Paws" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
